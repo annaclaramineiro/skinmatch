@@ -1,0 +1,267 @@
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SkinMatch - Página Inicial</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <style>
+    /* 🌿 GERAL */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background-color: #f4eee9;
+      color: #2f1d16;
+    }
+
+    /* 🌿 HEADER */
+    header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 999;
+      background-color: #e3d7ce;
+      border-bottom: 8px solid #71472d;
+      transition: 0.3s ease;
+    }
+
+    .header-content {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 40px;
+    }
+
+    .logo {
+      width: 100px;
+    }
+
+    nav.menu {
+      display: flex;
+      gap: 15px;
+    }
+
+    nav a {
+      color: #71472d;
+      text-decoration: none;
+      font-size: 0.9em;
+      padding: 8px 14px;
+      border-radius: 6px;
+      transition: 0.3s;
+    }
+
+    nav a:hover,
+    nav a.ativo {
+      background-color: #91714f;
+      color: #fff;
+    }
+
+    .menu-toggle {
+      display: none;
+      font-size: 28px;
+      color: #71472d;
+      cursor: pointer;
+    }
+
+    @media (max-width: 768px) {
+      nav.menu {
+        display: none;
+        flex-direction: column;
+        background-color: #e3d7ce;
+        width: 100%;
+        text-align: center;
+        padding: 10px 0;
+      }
+
+      nav.menu.ativo {
+        display: flex;
+      }
+
+      .menu-toggle {
+        display: block;
+      }
+    }
+
+    /* 🌿 SEÇÃO PRINCIPAL */
+    main {
+      padding-top: 130px;
+    }
+
+   .blocos {
+  display: flex;
+  flex-direction: column; /* ⬅ coloca um embaixo do outro */
+  align-items: center;    /* centraliza na tela */
+  gap: 40px;              /* espaço entre os quadros */
+  padding: 80px 20px;
+}
+
+.cartao {
+  width: 600px;
+  background-color: #e7e1dc;
+  border-radius: 25px;
+  padding: 25px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.cartao h3 {
+  color: #7a2b10;
+  font-size: 1.5em;
+  margin-bottom: 10px;
+}
+
+.cartao p {
+  font-size: 1.1em;
+  color: #000;
+  text-align: justify;
+  line-height: 1.5;
+}
+
+
+     footer {
+  background-color: #5e3c27; /* tom marrom */
+  color: #fff;
+  padding: 40px 20px;
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+  max-width: 1000px;
+  margin: 0 auto 20px auto;
+}
+
+.footer-box {
+  width: 230px;
+  text-align: left;
+}
+
+.footer-box i {
+  font-size: 28px;
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+.footer-box h4 {
+  font-size: 1em;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.footer-box p {
+  font-size: 0.9em;
+  line-height: 1.5;
+  color: #f1e9e3;
+}
+
+.email {
+  font-size: 0.9em;
+  color: #f3d8c2;
+}
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="header-content">
+      <img src="logo.png" alt="Logo SkinMatch" class="logo">
+
+      <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+      <nav class="menu">
+        <a href="index.html"><i class="fa-solid fa-house"></i> Página Inicial</a>
+      <a href="sobre.html"><i class="fa-solid fa-users"></i> Quem somos</a>
+        <a href="agende.php"><i class="fa-solid fa-calendar"></i> Agende sua consulta</a>
+        <a href="questionario.php"><i class="fa-solid fa-circle-question"></i> Descubra sua pele</a>
+        <a href="cadastro.php"><i class="fa-solid fa-circle-user"></i> Cadastro</a>
+        <a href="profissional.html"><i class="fa-solid fa-user-nurse"></i> Para profissinais</a>
+         <a href="login.html"><i class="fa-solid fa-arrow-right-to-bracket"></i>Login</a>
+      </nav>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="blocos">
+     
+      <div class="cartao">
+        <h3>Quem somos nós?</h3>
+        <p>
+          A <strong>SkinMatch</strong> é uma plataforma digital criada para conectar pessoas que buscam cuidados personalizados com a pele a profissionais especializados em estética e dermatologia.
+        </p>
+      </div>
+
+      <div class="cartao segundo">
+        <h3>Nosso objetivo</h3>
+        <p>
+          Nosso objetivo é simplificar o autocuidado, tornando-o acessível, confiável e personalizado para cada tipo de pele.  
+          Com base em um diagnóstico rápido do tipo de pele, oferecemos recomendações inteligentes de produtos e a possibilidade de agendar consultas com clínicas e profissionais próximos.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+  <div class="footer-container">
+    <div class="footer-box">
+      <i class="fab fa-instagram"></i>
+      <h4>DIAGNÓSTICO PERSONALIZADO</h4>
+      <p>Análise rápida do seu tipo de pele e das suas necessidades.</p>
+    </div>
+
+    <div class="footer-box">
+      <i class="fab fa-whatsapp"></i>
+      <h4>CONEXÃO COM ESPECIALISTAS</h4>
+      <p>Agende consultas com profissionais de estética e dermatologia próximos a você.</p>
+    </div>
+
+    <div class="footer-box">
+      <i class="fab fa-tiktok"></i>
+      <h4>ATENDIMENTO PERSONALIZADO</h4>
+      <p>Por chat, whatsapp, email ou redes sociais.</p>
+    </div>
+
+    <div class="footer-box">
+      <i class="fa-solid fa-wand-magic-sparkles"></i>
+      <h4>RECOMENDAÇÃO INTELIGENTE</h4>
+      <p>Encontre os melhores produtos de skincare de diversas marcas, indicados pro seu perfil.</p>
+    </div>
+  </div>
+
+  <p class="email">@SKinMatchcontato@gmail.com</p>
+</footer>
+<script>
+    // Fixar sombra ao rolar
+    window.addEventListener('scroll', function () {
+      const header = document.querySelector('header');
+      if (window.scrollY > 50) {
+        header.classList.add('scrolled');
+      } else {
+        header.classList.remove('scrolled');
+      }
+    });
+
+    // Ativar o menu responsivo
+    function toggleMenu() {
+      document.querySelector('.menu').classList.toggle('ativo');
+    }
+
+    // Destacar a página atual
+    document.addEventListener("DOMContentLoaded"), () => {
+      const links = document.querySelectorAll("nav a");
+      const current = window.location.pathname.split("/").pop();
+    }
+    </script>
+</body>
+
+</html>

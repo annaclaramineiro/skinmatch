@@ -1,0 +1,83 @@
+<html> 
+    <style>/* HEADER */
+    header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 999;
+      background-color: #e3d7ce;
+      border-bottom: 8px solid #71472d;
+      transition: 0.3s ease;
+    }
+
+    .header-content {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 40px;
+    }
+
+    .logo {
+      width: 100px;
+    }
+
+    nav.menu {
+      display: flex;
+      gap: 15px;
+    }
+
+    nav a {
+      color: #71472d;
+      text-decoration: none;
+      font-size: 0.9em;
+      padding: 8px 14px;
+      border-radius: 6px;
+      transition: 0.3s;
+    }
+
+    nav a:hover,
+    nav a.ativo {
+      background-color: #91714f;
+      color: #fff;
+    }
+    a{
+      color: #71472d;
+      text-decoration: none;
+      align-items: center;
+      font-size:0.8em;
+      padding: 6px 04px;
+      border-radius: 10px;
+      transition: 0.3s;
+    }
+
+    a:hover,
+    a.ativo {
+      background-color: #91714f;
+      color: #fff;
+    }
+    .menu-toggle {
+      display: none;
+      font-size: 28px;
+      color: #71472d;
+      cursor: pointer;
+    }
+</style>
+      <header>
+    <div class="top-bar"></div>
+
+    <div class="header-content">
+      <img src="logo.png" alt="Logo SkinMatch" class="logo">
+
+      <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+      <nav class="menu">
+      
+        <a href="sobre.html"><i class="fa-solid fa-users"></i> Quem somos</a>
+        <a href="agende.html"><i class="fa-solid fa-calendar"></i> Agende sua consulta</a>
+        <a href="questionario.html"><i class="fa-solid fa-certificate"></i> Descubra sua pele</a>
+        <a href="cadastro.php"><i class="fa-solid fa-circle-user"></i> Cadastro</a>
+        <a href="profissional.html"><i class="fa-solid fa-user-nurse"></i> Para profissinais</a>
+        <a href="logado.php"><i class="fa-solid fa-circle-user"></i> Perfil</a>
+      </nav>
+    </div>
+  </header></html> 
