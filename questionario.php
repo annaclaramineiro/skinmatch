@@ -23,7 +23,7 @@ session_start();
     }
 
     header {
-      position: fixed;
+    
       top: 0;
       width: 100%;
       z-index: 999;
@@ -334,7 +334,7 @@ session_start();
       }
     }
 
-   function mostrarResultado() {
+    function mostrarResultado() {
   document.getElementById("quiz").classList.add("oculto");
   resultadoEl.classList.remove("oculto");
 
@@ -343,7 +343,7 @@ session_start();
   );
 
  const mensagens = {
-  oleosa: `
+   oleosa: `
     <p>Sua pele é oleosa — Ela produz mais sebo, causando brilho excessivo e tendência à acne. Prefira produtos leves, oil-free e com textura em gel.</p>
     <br>
     <h3 style="color:#71472d; margin-bottom:10px;">🔥 Produtos recomendados:</h3>
@@ -352,23 +352,23 @@ session_start();
 
       <div class="card">
     <img src ="gel_limpeza.jpg">
-        <h4>Gel de Limpeza Oil-Free</h4>
+    <h4>Gel de Limpeza Oil-Free</h4>
+    <a href="https://www.principiaskin.com/gel-de-limpeza-gl-02-200g-glicerina-pca-sodio-pele-sensivel.html?gad_source=4&gad_campaignid=22190892659&gbraid=0AAAAACnHXQaZVxamCN5_RGCpAAfrNGtXm&gclid=Cj0KCQiAiqDJBhCXARIsABk2kSmCHv--OJlRwfDftcqSBlGv17dTKxJHlWsQtcxXGV7PcQrp9leygvYaAhEcEALw_wcB" target="_blank"></a>
         <p>Remove a oleosidade sem agredir a pele.</p>
-        <a href="https://www.principiaskin.com/gel-de-limpeza-gl-02-200g-glicerina-pca-sodio-pele-sensivel.html?gad_source=4&gad_campaignid=22190892659&gbraid=0AAAAACnHXQaZVxamCN5_RGCpAAfrNGtXm&gclid=Cj0KCQiAiqDJBhCXARIsABk2kSmCHv--OJlRwfDftcqSBlGv17dTKxJHlWsQtcxXGV7PcQrp9leygvYaAhEcEALw_wcB" target="_blank">Comprar agora</a>
-      </div>
+              </div>
 
-      <div class="card">
+      <div cl ass="card">
         <img src="nivea.jpg" alt="Protetor Solar Toque Seco">
-        <h4>Protetor Solar Toque Seco</h4>
+               <a href="https://www.amazon.com.br/NIVEA-Protetor-Solar-Facial-Antissinais/dp/B0BD6755LC/ref=asc_df_B0BD6755LC?mcid=60e6bf54461d37e3a8464f10126852df&tag=googleshopp00-20&linkCode=df0&hvadid=709963977515&hvpos=&hvnetw=g&hvrand=5768907612045273436&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=1001566&hvtargid=pla-1790989501331&psc=1&language=pt_BR&gad_source=4" target="_blank">
+ <h4>Protetor Solar Toque Seco</h4></a>
         <p>Controle de brilho com proteção diária.</p>
-        <a href="https://www.amazon.com.br/NIVEA-Protetor-Solar-Facial-Antissinais/dp/B0BD6755LC/ref=asc_df_B0BD6755LC?mcid=60e6bf54461d37e3a8464f10126852df&tag=googleshopp00-20&linkCode=df0&hvadid=709963977515&hvpos=&hvnetw=g&hvrand=5768907612045273436&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=1001566&hvtargid=pla-1790989501331&psc=1&language=pt_BR&gad_source=4" target="_blank">Comprar agora</a>
       </div>
 
       <div class="card">
         <img src="hidratante.jpg" alt="Hidratante em Gel">
-        <h4>Hidratante em Gel</h4>
+        <a href="https://www.amazon.com.br/Garnier-Uniform-Hidratante-Facial-Antiacne/dp/B0DP82JTQH/ref=asc_df_B0DP82JTQH?mcid=273fa97aab093fdab5c0fbfe837adc94&tag=googleshopp00-20&linkCode=df0&hvadid=709963977566&hvpos=&hvnetw=g&hvrand=9088550502362939049&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=1001566&hvtargid=pla-2392718075008&language=pt_BR&gad_source=1&th=1" target="_blank"><h4>Hidratante em Gel</h4></a>
         <p>Hidratação leve para o dia a dia.</p>
-        <a href="https://www.amazon.com.br/Garnier-Uniform-Hidratante-Facial-Antiacne/dp/B0DP82JTQH/ref=asc_df_B0DP82JTQH?mcid=273fa97aab093fdab5c0fbfe837adc94&tag=googleshopp00-20&linkCode=df0&hvadid=709963977566&hvpos=&hvnetw=g&hvrand=9088550502362939049&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=1001566&hvtargid=pla-2392718075008&language=pt_BR&gad_source=1&th=1" target="_blank">Comprar agora</a>
+       
       </div>
 
     </div>
@@ -382,24 +382,24 @@ session_start();
     <div class="cards-produtos">
 
       <div class="card">
-        <img src="img/creme-hidratante.jpg" alt="Creme Hidratante">
+        <img src="hidratante_s.jpg" alt="Creme Hidratante">
         <h4>Creme Hidratante Profundo</h4>
         <p>Nutrientes para restaurar a barreira da pele.</p>
-        <a href="https://sualoja.com/creme" target="_blank">Comprar agora</a>
+        <a href="https://www.amazon.com.br/Cetaphil-Lo%C3%A7%C3%A3o-Hidratante-59mL-Travel/dp/B0CKS3LM2R/ref=asc_df_B0CKS3LM2R?mcid=85c270d1d17832b383e99cd2624fe5bf&tag=googleshopp00-20&linkCode=df0&hvadid=709963977494&hvpos=&hvnetw=g&hvrand=6636156643091451817&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9196984&hvtargid=pla-2371561759341&language=pt_BR&gad_source=4&th=1" target="_blank"><i class="fa-solid fa-bag-shopping"></i></a>
       </div>
 
       <div class="card">
-        <img src="img/serum-hialuronico.jpg" alt="Sérum Hialurônico">
+        <img src="serum.jpg" alt="Sérum Hialurônico">
         <h4>Sérum de Ácido Hialurônico</h4>
         <p>Hidratação intensa e brilho natural.</p>
-        <a href="https://sualoja.com/hialuronico" target="_blank">Comprar agora</a>
+        <a href="https://www.amazon.com.br/S%C3%A9rum-Hidratante-Principia-%C3%81cidos-Hialur%C3%B4nicos/dp/B08N18SRNJ/ref=asc_df_B08N18SRNJ?mcid=ea500ddaffe73f999884f498600344de&tag=googleshopp00-20&linkCode=df0&hvadid=709963977566&hvpos=&hvnetw=g&hvrand=7333264658801694479&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9196984&hvtargid=pla-1122240417489&psc=1&language=pt_BR&gad_source=1" target="_blank"><i class="fa-solid fa-bag-shopping"></i></a>
       </div>
 
       <div class="card">
-        <img src="img/oleo-facial.jpg" alt="Óleo facial">
-        <h4>Óleo Facial Nutritivo</h4>
+        <img src="protetor.jpg" alt="Protetor facial">
+        <h4>Protetor Facial</h4>
         <p>Perfeito para pele seca e sensível.</p>
-        <a href="https://sualoja.com/oleo" target="_blank">Comprar agora</a>
+        <a href="https://www.amazon.com.br/Novo-Neutrogena-Sun-Fresh-Facial/dp/B08NVML21R/ref=asc_df_B08NVML21R?mcid=dc0f1af58fa43623b22da18dc23ad784&tag=googleshopp00-20&linkCode=df0&hvadid=709963977515&hvpos=&hvnetw=g&hvrand=3760053439374279402&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9196984&hvtargid=pla-1188056155144&language=pt_BR&gad_source=1&th=1" target="_blank"><i class="fa-solid fa-bag-shopping"></i></a>
       </div>
 
     </div>
@@ -413,24 +413,24 @@ session_start();
     <div class="cards-produtos">
 
       <div class="card">
-        <img src="img/hidratante-equilibrante.jpg" alt="Hidratante Equilibrante">
-        <h4>Hidratante Equilibrante</h4>
+        <img src="hidratante.m.jpg" alt="Hidratante em gel">
+        <h4>Hidratante em gel</h4>
         <p>Controla o brilho sem ressecar.</p>
-        <a href="https://sualoja.com/hidratante-eq" target="_blank">Comprar agora</a>
+        <a href="https://www.amazon.com.br/Hidratante-Facial-Neutrogena-Hydro-Boost/dp/B06XQ27YLL/ref=asc_df_B06XQ27YLL?mcid=5e2923a0e9123595ae2852db19a04f89&tag=googleshopp00-20&linkCode=df0&hvadid=709877018109&hvpos=&hvnetw=g&hvrand=17555304964041841971&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9196984&hvtargid=pla-384190047758&language=pt_BR&gad_source=4&th=1" target="_blank"><i class="fa-solid fa-bag-shopping"></i></a>
       </div>
 
       <div class="card">
-        <img src="img/gel-limpeza-suave.jpg" alt="Gel de limpeza suave">
+        <img src="gel_limpeza.m.jpg" alt="Gel de limpeza suave">
         <h4>Gel de Limpeza Suave</h4>
         <p>Limpeza sem agressão.</p>
-        <a href="https://sualoja.com/limpeza-suave" target="_blank">Comprar agora</a>
+        <a href="https://www.amazon.com.br/Hidratante-Facial-Neutrogena-Hydro-Boost/dp/B06XQ27YLL/ref=asc_df_B06XQ27YLL?mcid=5e2923a0e9123595ae2852db19a04f89&tag=googleshopp00-20&linkCode=df0&hvadid=709877018109&hvpos=&hvnetw=g&hvrand=17555304964041841971&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9196984&hvtargid=pla-384190047758&language=pt_BR&gad_source=4&th=1" target="_blank"><i class="fa-solid fa-bag-shopping"></i></a>
       </div>
 
       <div class="card">
-        <img src="img/serum-balance.jpg" alt="Sérum Balance">
+        <img src="simple.jpg" alt="Sérum Balance">
         <h4>Sérum Balance Control</h4>
         <p>Equilibra oleosidade e hidratação.</p>
-        <a href="https://sualoja.com/balance" target="_blank">Comprar agora</a>
+        <a href="https://simpleorganic.com.br/products/ultra-serum-acido-glicolico-acido-hilauronico-squalane?utm_source=chatgpt.com" target="_blank"><i class="fa-solid fa-bag-shopping"></i></a>
       </div>
 
     </div>
@@ -440,14 +440,17 @@ session_start();
 
   // Conteúdo do resultado
   resultadoEl.innerHTML = `
-    <h2>${mensagens[tipo]}</h2>
-    <p>Com base nas suas respostas, identificamos que sua pele é <b>${tipo}</b>.</p>
+  <h2>Resultado do teste</h2>
+  ${mensagens[tipo]}
 
-<form action="salvar_questionario.php" method="POST"><button type="submit" class="btn-voltar">Salvar diagnóstico</button></form>
+  <form action="salvar_questionario.php" method="POST">
+      <input type="hidden" name="tipo_pele" value="${tipo}">
+      <button type="submit" class="btn-voltar">Salvar diagnóstico</button>
+  </form>
 
-    <button onclick="window.location.reload()" class="btn-voltar">Refazer teste</button>
-  `;
-}
+  <button onclick="window.location.reload()" class="btn-voltar">Refazer teste</button>
+`;
+    }
 
     function voltarPagina() {
       window.history.back();

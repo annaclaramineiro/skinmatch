@@ -35,23 +35,14 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             header("Location: painel_profissional.php");
             exit;
 
-        } else {
-            $_SESSION['erro_login'] = "Senha incorreta.";
-            header("Location: login_profissional.php");
-            exit;
+      } else {
+            echo "<script>alert('❌ Senha incorreta!'); window.history.back();</script>";
         }
 
     } else {
-        $_SESSION['erro_login'] = "E-mail não encontrado.";
-        header("Location: login_profissional.php");
-        exit;
+        echo "<script>alert('❌ Usuário não encontrado!'); window.history.back();</script>";
     }
-
-    $stmt->close();
-    $conn->close();
-
-} else {
-    echo "Acesso inválido.";
-    exit;
 }
+
+
 ?>
